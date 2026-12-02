@@ -58,7 +58,7 @@ publishMods {
     file = tasks.jar.flatMap { it.archiveFile }
     displayName = "GLA ${project.version}"
     changelog = providers.gradleProperty("changelog")
-    type = ALPHA
+    type = STABLE
     modLoaders = listOf("fabric", "forge", "neoforge")
     dryRun = providers.gradleProperty("publishDryRun").map(String::toBoolean).orElse(false)
 

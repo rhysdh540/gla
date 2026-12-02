@@ -4,6 +4,7 @@
   "version": "${version}",
   "name": "GLA",
   "description": "OpenGL Additions for macOS",
+  "icon": "gla.png",
   "authors": ["rdh"],
   "entrypoints": {
     "preLaunch": ["dev.rdh.gla.GlaLoader::load"]

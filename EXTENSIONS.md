@@ -15,7 +15,7 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 - `GL_ARB_post_depth_coverage`
 - `GL_ARB_shader_stencil_export`
 - `GL_ARB_shader_viewport_layer_array`
-- `GL_NV_fragment_shader_barycentric`, `GL_EXT_fragment_shader_barycentric` (no `pervertexEXT` inputs)
+- `GL_NV_fragment_shader_barycentric`, `GL_EXT_fragment_shader_barycentric` (no `pervertexEXT` inputs after a mesh shader)
 - `GL_EXT_texture_shadow_lod`
 - `GL_EXT_shader_image_load_formatted`
 - `GL_EXT_shader_image_load_store` (no multisample images)
