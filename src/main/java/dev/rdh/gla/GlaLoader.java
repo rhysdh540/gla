@@ -1,5 +1,6 @@
 package dev.rdh.gla;
 
+import org.lwjgl.sdl.SDLHints;
 import org.lwjgl.system.Configuration;
 
 import java.io.IOException;
@@ -53,6 +54,11 @@ public final class GlaLoader {
 				Configuration.OPENGL_LIBRARY_NAME.set(p);
 				library = p;
 			} catch (NoClassDefFoundError ignore) {
+			}
+			try {
+				// 26.4 has sdl load gl itself
+				SDLHints.SDL_SetHint(SDLHints.SDL_HINT_OPENGL_LIBRARY, p);
+			} catch (LinkageError ignore) {
 			}
 		} catch (IOException e) {
 			throw new UncheckedIOException("failed to load gla", e);

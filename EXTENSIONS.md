@@ -9,14 +9,16 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 - `GL_AMD_gpu_shader_half_float`
 - `GL_AMD_shader_trinary_minmax`
 - `GL_INTEL_shader_integer_functions2`
-- `GL_KHR_shader_subgroup` (one-lane subgroups in tessellation control shaders, in vertex shaders of programs with tessellation or a geometry stage, in isoline, quad and point-mode evaluation shaders, and in transform feedback captures)
+- `GL_KHR_shader_subgroup`
 - `GL_ARB_shader_ballot`
 - `GL_ARB_fragment_shader_interlock`
 - `GL_ARB_post_depth_coverage`
 - `GL_ARB_shader_stencil_export`
 - `GL_ARB_shader_viewport_layer_array`
-- `GL_NV_fragment_shader_barycentric`, `GL_EXT_fragment_shader_barycentric` (no `pervertexEXT` inputs after a mesh shader)
+- `GL_NV_fragment_shader_barycentric`, `GL_EXT_fragment_shader_barycentric`
+- `GL_AMD_shader_explicit_vertex_parameter`
 - `GL_EXT_texture_shadow_lod`
+- `GL_AMD_shader_image_load_store_lod`
 - `GL_EXT_shader_image_load_formatted`
 - `GL_EXT_shader_image_load_store` (no multisample images)
 - `GL_EXT_shader_framebuffer_fetch`, `GL_EXT_shader_framebuffer_fetch_non_coherent`
@@ -29,7 +31,7 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 
 ## Mesh shaders
 
-- `GL_NV_mesh_shader`, `GL_EXT_mesh_shader`\* (up to 4 views)
+- `GL_NV_mesh_shader`, `GL_EXT_mesh_shader`\*
 - `GL_NV_representative_fragment_test`\*
 
 ## Memory and draws
@@ -52,6 +54,8 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 
 - `GL_ARB_bindless_texture`
 - `GL_ARB_seamless_cubemap_per_texture`, `GL_AMD_seamless_cubemap_per_texture`
+- `GL_EXT_texture_sRGB_R8`, `GL_EXT_texture_sRGB_RG8`
+- `GL_ARB_texture_filter_minmax`, `GL_EXT_texture_filter_minmax`‡
 - `GL_KHR_texture_compression_astc_ldr`, `GL_KHR_texture_compression_astc_hdr`, `GL_KHR_texture_compression_astc_sliced_3d`
 
 ## Blending
@@ -65,4 +69,5 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 - `GL_ARB_debug_output`, `GL_EXT_polygon_offset_clamp`, `GL_EXT_shader_integer_mix`
 
 \* M3 or later, on macOS 26.4 or later.<br>
-† macOS 26.4 or later.
+† macOS 26.4 or later.<br>
+‡ M5 or later.

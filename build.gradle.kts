@@ -36,6 +36,7 @@ repositories {
 dependencies {
     implementation("org.lwjgl:lwjgl:3.4.3")
     implementation("org.lwjgl:lwjgl-opengl:3.4.3")
+    implementation("org.lwjgl:lwjgl-sdl:3.4.3")
     implementation("net.fabricmc:fabric-loader:0.19.5")
     compileOnly(stubs.output)
 }
@@ -66,6 +67,17 @@ publishMods {
         accessToken = providers.environmentVariable("MODRINTH_PAT")
         projectId = "I8Eiesvj"
         environment = CLIENT_ONLY
+        minecraftVersionRange {
+            start = "1.17"
+            end = "latest"
+        }
+    }
+
+    curseforge {
+        accessToken = providers.environmentVariable("CURSEFORGE_TOKEN")
+        projectId = "1850241"
+        client = true
+        server = false
         minecraftVersionRange {
             start = "1.17"
             end = "latest"
