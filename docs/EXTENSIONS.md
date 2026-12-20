@@ -43,7 +43,7 @@ Extensions that gla exposes on top of 4.6, excluding those that Apple already ha
 - `GL_NV_vertex_attrib_integer_64bit`
 - `GL_ARB_sparse_buffer`†
 - `GL_ARB_sparse_texture`, `GL_ARB_sparse_texture2`, `GL_ARB_sparse_texture_clamp`† (no image access to multisample sparse textures)
-- `GL_NVX_gpu_memory_info`
+- `GL_NVX_gpu_memory_info`, `GL_ATI_meminfo`
 
 ## Framebuffers
 

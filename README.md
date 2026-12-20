@@ -10,6 +10,8 @@ and more correct than Apple's.
 - Lets mods that need newer OpenGL run on macOS, including advanced Iris shader packs and mods like Voxy and Nvidium
 - Loads on Fabric, Forge, NeoForge and older LaunchWrapper-based loaders
 
+more info under [`docs/`](docs)
+
 ## Requirements
 
 - a mac with Apple Silicon (an M-series chip)
